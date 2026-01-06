@@ -1,0 +1,2 @@
+# Face-Recognition-System-Designed-for-Raspberry-Pi-or-Other-Devices-Running-Ubuntu-OS
+This repository provides a complete implementation of a Face Recognition System designed to run on Raspberry Pi or other devices using Ubuntu OS. The project focuses on delivering a lightweight yet efficient solution for real-time face detection and recognition, making it suitable for embedded systems and low-resource environments.
